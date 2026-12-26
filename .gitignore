@@ -1,0 +1,39 @@
+# Visual Studio workspace and user settings
+.vs/
+*.suo
+*.vcxproj.user
+*.VC.db
+*.VC.opendb
+*.aps
+
+# Default MSBuild output and intermediate directories
+/[Dd]ebug/
+/[Rr]elease/
+/x86/
+/x64/
+/tests/[Dd]ebug/
+/tests/[Rr]elease/
+/tests/x86/
+/tests/x64/
+
+# Compiler and linker outputs outside those directories
+*.obj
+*.res
+*.pch
+*.pdb
+*.ipdb
+*.iobj
+*.idb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.recipe
+*.tlog/
+*.lastbuildstate
+*.FileListAbsolute.txt
+*.log
+
+# Local Windows DLLs used as input to tools/gen_forwards.ps1
+/original/

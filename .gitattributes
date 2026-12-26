@@ -1,0 +1,19 @@
+# Normalize text in Git and use LF by default on checkout.
+* text=auto eol=lf
+
+# Visual Studio metadata and the generated export table use CRLF on checkout.
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+*.vcxproj.user text eol=crlf
+/forwards.c text eol=crlf
+
+# Windows binaries and resource assets
+*.aps binary
+*.bmp binary
+*.cur binary
+*.dll binary
+*.exe binary
+*.ico binary
+*.lib binary
+*.res binary

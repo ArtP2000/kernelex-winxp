@@ -1,0 +1,54 @@
+LIBRARY kernelex
+EXPORTS
+	InitializeSRWLock = RtlpInitializeSRWLock
+	AcquireSRWLockExclusive = RtlpAcquireSRWLockExclusive
+	AcquireSRWLockShared = RtlpAcquireSRWLockShared
+	ReleaseSRWLockExclusive = RtlpReleaseSRWLockExclusive
+	ReleaseSRWLockShared = RtlpReleaseSRWLockShared
+
+	TryAcquireSRWLockExclusive = RtlpTryAcquireSRWLockExclusive
+	TryAcquireSRWLockShared = RtlpTryAcquireSRWLockShared
+
+	InitializeConditionVariable = RtlpInitializeConditionVariable
+	WakeConditionVariable = RtlpWakeConditionVariable
+	WakeAllConditionVariable = RtlpWakeAllConditionVariable
+	SleepConditionVariableCS = SleepConditionVariableCS_XP
+	SleepConditionVariableSRW = SleepConditionVariableSRW_XP
+
+	InitOnceInitialize = RtlpRunOnceInitialize
+	InitOnceBeginInitialize = InitOnceBeginInitialize_XP
+	InitOnceComplete = InitOnceComplete_XP
+	InitOnceExecuteOnce = InitOnceExecuteOnce_XP
+
+	InitializeCriticalSectionEx = InitializeCriticalSectionEx_XP
+
+	FlsAlloc = FlsAlloc_XP
+	FlsFree = FlsFree_XP
+	FlsGetValue = FlsGetValue_XP
+	FlsSetValue = FlsSetValue_XP
+
+	GetFileInformationByHandleEx = GetFileInformationByHandleEx_XP
+	SetFileInformationByHandle = SetFileInformationByHandle_XP
+	GetFinalPathNameByHandleA = GetFinalPathNameByHandleA_XP
+	GetFinalPathNameByHandleW = GetFinalPathNameByHandleW_XP
+	CreateSymbolicLinkA = CreateSymbolicLinkA_XP
+	CreateSymbolicLinkW = CreateSymbolicLinkW_XP
+
+	GetTickCount64 = GetTickCount64_XP
+	RaiseFailFastException = RaiseFailFastException_XP
+	BaseSetLastNTError
+
+	InterlockedCompareExchange64 = InterlockedCompareExchange64_XP
+
+	CompareStringOrdinal = CompareStringOrdinal_XP
+	CompareStringEx = CompareStringEx_XP
+
+	; Replacements for functions that already exist on XP: intercept dynamic
+	; lookups of the new APIs, and accept the flags added after XP.
+	GetProcAddress = GetProcAddress_Ext
+	LoadLibraryExA = LoadLibraryExA_XP
+	LoadLibraryExW = LoadLibraryExW_XP
+	FindFirstFileExA = FindFirstFileExA_XP
+	FindFirstFileExW = FindFirstFileExW_XP
+	CreateProcessA = CreateProcessA_XP
+	CreateProcessW = CreateProcessW_XP

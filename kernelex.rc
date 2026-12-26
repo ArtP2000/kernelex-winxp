@@ -1,0 +1,33 @@
+#include <winver.h>
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION    1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK  VS_FFI_FILEFLAGSMASK
+#ifdef _DEBUG
+ FILEFLAGS      VS_FF_DEBUG
+#else
+ FILEFLAGS      0
+#endif
+ FILEOS         VOS_NT_WINDOWS32
+ FILETYPE       VFT_DLL
+ FILESUBTYPE    VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"    /* U.S. English, Unicode */
+        BEGIN
+            VALUE "FileDescription",  "kernel32 extension for Windows XP"
+            VALUE "FileVersion",      "1.0.0.1"
+            VALUE "InternalName",     "kernelex"
+            VALUE "LegalCopyright",   "Ported from Wine and xpext; see project sources"
+            VALUE "OriginalFilename", "kernelex.dll"
+            VALUE "ProductName",      "kernelex"
+            VALUE "ProductVersion",   "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 0x04B0
+    END
+END
